@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial;
+  padding: 20px;
+  background-image: url("https://t4.ftcdn.net/jpg/06/24/10/75/360_F_624107556_yY79S5PsrgBAbEGZaTfqgrKm3DBsYt3C.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-bottom: 20px;
+  text-decoration: underline;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 10px;
+  margin-bottom: 20px;
+  background-color: rgba(64, 62, 62, 0.8);
+  height: 200px;
+  width: 800px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  padding: 8px;
+  height: fit-content;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  height: fit-content;
+  border-radius: 8px;
+  border: none;
+  background-color: rgb(70, 70, 221);
+  color: white;
+  font-weight: 700;
+}
+
+ul {
+  list-style: none;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+li {
+  background: rgb(168, 133, 172);
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 300px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.name {
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0;
+}
+
+.desc {
+  font-style: italic;
+  color: rgb(100, 100, 100);
+  font-size: small;
+  text-indent: 20px;
+}
+
+.numbers {
+  display: flex;
+  margin-top: 5px;
+  justify-content: space-around;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+}
+
+.dltBtn {
+  background-color: rgb(221, 70, 70);
+  padding: 8px 30px;
+}
+
+.buyBtn {
+  background-color: rgb(70, 221, 70);
+  padding: 8px 30px;
+}
